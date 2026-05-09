@@ -5,8 +5,6 @@ public class Animal{
     private String cor;
     private String ambiente;
     private float velocidadeMedia;
-    public Animal(){
-    }
     public Animal(String nome, float comprimento, int numerodepatas, String cor, String ambiente,
             float velocidadeMedia) {
         Nome = nome;
@@ -54,7 +52,12 @@ public class Animal{
     }
     public void dados(){
         System.out.println("Relatorio Animal");
-
+        System.out.println("Nome do Animal:"+Nome);
+        System.out.println("Comprimento do Animal"+comprimento);
+        System.out.println("Número de Patas:"+numerodepatas);
+        System.out.println("Cor do Animal:"+cor);
+        System.out.println("Ambiente do Animal:"+ambiente);
+        System.out.println("Velocidade Media do Animal:"+velocidadeMedia);
     }
     
 }
